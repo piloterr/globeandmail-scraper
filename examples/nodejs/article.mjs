@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node article.mjs
 
 const params = new URLSearchParams({
-  "query": "https://www.theglobeandmail.com/world/article-eight-killed-in-attack-on-canadian-operated-mining-project-in-pakistan/",
+  "query": "https://www.theglobeandmail.com/world/article-serbia-election-saicic-victory-student-movement/",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/globeandmail/article?${params}`, {

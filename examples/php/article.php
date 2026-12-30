@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php article.php
 
 $params = http_build_query([
-    'query' => 'https://www.theglobeandmail.com/world/article-eight-killed-in-attack-on-canadian-operated-mining-project-in-pakistan/',
+    'query' => 'https://www.theglobeandmail.com/world/article-serbia-election-saicic-victory-student-movement/',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/globeandmail/article?' . $params);
